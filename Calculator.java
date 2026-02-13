@@ -48,9 +48,9 @@ public class Calculator {
 			  break;
 		  case 4:
 			  System.out.println("Enter number1 =  ");
-				double x1= sc.nextInt();
+				double x1= sc.nextDouble();
 				 System.out.println("Enter  number2 =  ");
-				double y1= sc.nextInt();
+				double y1= sc.nextDouble();
 				double  result1=x1/y1;
 				 System.out.println("Division = "+result1);
 				 System.out.println();
@@ -66,3 +66,4 @@ public class Calculator {
 	}
 
 }
+
